@@ -2,10 +2,13 @@
 
 > - <a><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Font_Awesome_5_brands_github.svg/54px-Font_Awesome_5_brands_github.svg.png" height="24"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/GitHub_logo_2013.svg/128px-GitHub_logo_2013.svg.png" height="24"></a>
 > - 此条目创建于 2023/09/04 。
-> - 第1次修改 - 2023/09/04 。
+> - 第2次修改 - 2023/09/12 。
 - 以下问题是用户普遍反馈的问题，基本涵盖了大部分可能会踩到的坑及解决方法。该条目会随时补充，欢迎私信或提issues。
 
 ### Java问题
+  - **[新版服务端适用] 找不到Java**
+  1. 新版服务端内置了Java，可以排除大部分已知问题。如果出错，请尝试重置Java路径。
+
   - **Java导致的服务端启动出错**
 
   如果你的报错信息和下面给出的示例类似，那么这个解决方法适合你：可能是计算机上安装的Java版本太高。
