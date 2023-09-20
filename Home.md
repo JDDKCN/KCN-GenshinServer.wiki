@@ -2,7 +2,7 @@
 
 > - <a><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Font_Awesome_5_brands_github.svg/54px-Font_Awesome_5_brands_github.svg.png" height="24"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/GitHub_logo_2013.svg/128px-GitHub_logo_2013.svg.png" height="24"></a>
 > - 此条目创建于 2023/09/04 。
-> - 第1次修改 - 2023/09/04 。
+> - 第2次修改 - 2023/09/20 。
 - 请仔细阅读，此Wiki可以解决您遇到的大部分问题。
 
 ### 使用环境
@@ -58,6 +58,7 @@
 
   1. 请在顶部工具栏-设置选项卡-Mod(3dmigoto)工具中点击 `一键注入` 按钮。程序将启动注入程序及原神主程序。如果在启动后看见程序上下边栏出现绿色的字母/数字，则说明注入成功。
   2. 请在顶部工具栏-设置选项卡-Mod(3dmigoto)工具中点击 `打开mod文件夹` 按钮，把解压好的mod放入文件夹中，重启游戏即可生效。
+  3. 3dmigoto安装一次即生效，不需要重复安装。当不需要时，请卸载。
 
 ### 疑难解答
 使用时出现了bug或自己难以解决的问题？请前往 [疑难解答](https://github.com/JDDKCN/KCN-GenshinServer/wiki/bugs) 寻找帮助。
